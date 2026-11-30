@@ -61,6 +61,9 @@ export class BancoDePalavras {
     return categorias.sort();
   }
 
+  /**
+   * @param {string | null} [categoria]
+   */
   sortear(categoria = null) {
     let candidatas = this.#palavras;
 

@@ -1,38 +1,30 @@
-# Jogo da Forca
+# Jogo da Forca V2.0 (React Native + Expo)
 
-Implementação de um **Jogo da Forca** interativo via console em **JavaScript (Node.js)**, aplicando os conceitos de Programação Orientada a Objetos (POO) e fundamentos de JavaScript vistos em aula.
+Evolução do projeto **Jogo da Forca** (`v1.0` no console JavaScript -> **`v2.0` com interface gráfica em React Native & Expo**), mantendo e reutilizando as classes de Programação Orientada a Objetos da versão anterior.
 
-## Conceitos aplicados
+## Novidades da V2.0 (Slide 29)
 
-- **POO**:
-  - **Abstração**: classes `Palavra`, `BancoDePalavras`, `Jogo`, `JogoDaForca` e `ConsoleForca`.
-  - **Encapsulamento**: propriedades privadas (`#`) com getters e validação de estado.
-  - **Herança**: `JogoDaForca extends Jogo`.
-  - **Polimorfismo**: sobrescrita do método `obterResumo()` na classe `JogoDaForca`.
-- **JavaScript**:
-  - Variáveis `let` e `const` com nomenclatura `camelCase`.
-  - Tipos de dados (números, strings, booleanos, objetos, arrays, funções).
-  - Operadores matemáticos, comparativos e lógicos.
-  - Condicionais (`if`, `else if`, `else`, `switch`) e laços (`for`, `for...in`, `while`, `do...while`).
-  - Manipulação de arrays (`push`, `length`, `sort`, `includes`).
+- Interface mobile/web construída em **React Native + Expo** (`App.tsx`) com `View`, `Text`, `Image`, `TouchableOpacity`, `ScrollView` e `StyleSheet`.
+- Desenho visual da forca que evolui a cada erro (cabeça, tronco, braços e pernas).
+- Teclado virtual interativo com destaque visual de acertos e erros.
+- Filtro de categorias, placar de vitórias/derrotas e revelação de dica.
+- Reaproveitamento direto das classes `Palavra`, `BancoDePalavras`, `Jogo` e `JogoDaForca` da V1.0.
+
+## Histórico de Versões (Git)
+
+- **`v1.0`**: Versão original em JavaScript executada pelo console (ainda disponível via `npm run console`).
+- **`v2.0`**: Versão aprimorada com interface gráfica em React Native + Expo.
 
 ## Como executar
 
-Requisito: **Node.js 18+** instalado.
-
-```bash
-cd jogo-da-forca
-npm start
+```powershell
+npm install
+npx expo start
 ```
 
-Ou diretamente:
+### Rodar a versão console (V1.0) ou testes
 
-```bash
-node src/index.js
-```
-
-## Como rodar os testes
-
-```bash
+```powershell
+npm run console
 npm test
 ```
