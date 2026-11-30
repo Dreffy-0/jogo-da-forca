@@ -1,0 +1,11 @@
+{
+  "name": "jogo-da-forca",
+  "version": "1.0.0",
+  "description": "Jogo da Forca em JavaScript no console usando POO e classes (Atividade Slide 25)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/jogoDaForca.test.js"
+  }
+}
